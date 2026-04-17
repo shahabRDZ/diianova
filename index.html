@@ -11,7 +11,7 @@
 <body>
 
   <!-- Announcement Bar -->
-  <div class="announcement-bar">
+  <div class="announcement-bar" data-cms="announcement">
     Free shipping on orders over $75 &nbsp;·&nbsp; Hand-poured with love in small batches
   </div>
 
@@ -57,18 +57,19 @@
   <section class="hero">
     <div class="hero-content">
       <div class="hero-text fade-up">
-        <p class="subtitle">Handmade with Intention</p>
-        <h1>Light Your Space<br>with <em>Meaning</em></h1>
-        <p>Each Diianova candle is hand-poured in small batches using 100% natural soy wax, crafted to fill your home with warmth, calm, and a sense of belonging.</p>
+        <p class="subtitle" data-cms="hero-subtitle">Handmade with Intention</p>
+        <h1 data-cms="hero-title">Light Your Space<br>with <em>Meaning</em></h1>
+        <p data-cms="hero-desc">Each Diianova candle is hand-poured in small batches using 100% natural soy wax, crafted to fill your home with warmth, calm, and a sense of belonging.</p>
         <div class="hero-buttons">
-          <a href="shop.html" class="btn btn-primary">Shop Collection</a>
-          <a href="about.html" class="btn btn-outline">Our Story</a>
+          <a href="shop.html" class="btn btn-primary" data-cms="hero-btn1">Shop Collection</a>
+          <a href="about.html" class="btn btn-outline" data-cms="hero-btn2">Our Story</a>
         </div>
       </div>
       <div class="hero-image fade-in">
         <div class="hero-image-wrapper">
           <img src="images/0AB4E7F1-6479-4BFF-9764-D073AFA1709F.PNG"
                alt="Diianova Iced Caramel Macchiato handmade soy candle"
+               data-cms-img="hero-image"
                style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="hero-floating-badge">
@@ -86,9 +87,9 @@
   <section class="featured-products section-padding">
     <div class="container">
       <div class="section-header fade-up">
-        <p class="subtitle">Curated for You</p>
-        <h2>Our Bestsellers</h2>
-        <p>Discover the scents that have captured hearts and filled homes with warmth and tranquility.</p>
+        <p class="subtitle" data-cms="featured-subtitle">Curated for You</p>
+        <h2 data-cms="featured-title">Our Bestsellers</h2>
+        <p data-cms="featured-desc">Discover the scents that have captured hearts and filled homes with warmth and tranquility.</p>
       </div>
 
       <div class="products-grid stagger-children">
@@ -162,14 +163,14 @@
     <div class="container">
       <div class="brand-story-grid">
         <div class="brand-story-image slide-left">
-          <img src="images/A4CF0064-0659-4078-B49D-6EA8FE76D7CB.PNG" alt="Diianova Strawberry Matcha Latte handmade candle" style="width:100%;height:100%;object-fit:cover;border-radius:16px;min-height:500px;">
+          <img src="images/A4CF0064-0659-4078-B49D-6EA8FE76D7CB.PNG" alt="Diianova Strawberry Matcha Latte handmade candle" data-cms-img="story-image" style="width:100%;height:100%;object-fit:cover;border-radius:16px;min-height:500px;">
         </div>
         <div class="brand-story-text slide-right">
-          <p class="subtitle">Our Story</p>
-          <h2>Born from a Love of<br>Light & Intention</h2>
-          <p>Diianova began in a small kitchen with a simple belief: that the objects we surround ourselves with should carry meaning. Each candle we create is more than wax and wick — it's a moment of peace, a ritual of self-care.</p>
-          <blockquote>"We don't just make candles. We craft the feeling of coming home."</blockquote>
-          <p>Our founder started hand-pouring candles as a way to find calm in a chaotic world. What began as a personal ritual became a passion, and then a purpose — to share that warmth with you.</p>
+          <p class="subtitle" data-cms="story-subtitle">Our Story</p>
+          <h2 data-cms="story-title">Born from a Love of<br>Light & Intention</h2>
+          <p data-cms="story-p1">Diianova began in a small kitchen with a simple belief: that the objects we surround ourselves with should carry meaning. Each candle we create is more than wax and wick — it's a moment of peace, a ritual of self-care.</p>
+          <blockquote data-cms="story-quote">"We don't just make candles. We craft the feeling of coming home."</blockquote>
+          <p data-cms="story-p2">Our founder started hand-pouring candles as a way to find calm in a chaotic world. What began as a personal ritual became a passion, and then a purpose — to share that warmth with you.</p>
           <a href="about.html" class="btn btn-outline" style="margin-top:16px;">Read Our Story</a>
         </div>
       </div>
@@ -180,36 +181,36 @@
   <section class="values-section section-padding">
     <div class="container">
       <div class="section-header fade-up">
-        <p class="subtitle">What We Stand For</p>
-        <h2>Our Promise to You</h2>
-        <p>Every Diianova candle is a reflection of our commitment to quality, sustainability, and mindful living.</p>
+        <p class="subtitle" data-cms="values-subtitle">What We Stand For</p>
+        <h2 data-cms="values-title">Our Promise to You</h2>
+        <p data-cms="values-desc">Every Diianova candle is a reflection of our commitment to quality, sustainability, and mindful living.</p>
       </div>
 
       <div class="values-grid stagger-children">
         <div class="value-card">
           <div class="value-icon">🤲</div>
-          <h4>100% Handmade</h4>
-          <p>Each candle is carefully hand-poured with love and precision in our studio.</p>
+          <h4 data-cms="value1-title">100% Handmade</h4>
+          <p data-cms="value1-desc">Each candle is carefully hand-poured with love and precision in our studio.</p>
         </div>
         <div class="value-card">
           <div class="value-icon">🌱</div>
-          <h4>Eco-Friendly</h4>
-          <p>We use only natural, sustainably sourced materials for our products.</p>
+          <h4 data-cms="value2-title">Eco-Friendly</h4>
+          <p data-cms="value2-desc">We use only natural, sustainably sourced materials for our products.</p>
         </div>
         <div class="value-card">
           <div class="value-icon">🐰</div>
-          <h4>Vegan & Cruelty-Free</h4>
-          <p>No animal products, ever. Our candles are 100% plant-based and kind.</p>
+          <h4 data-cms="value3-title">Vegan & Cruelty-Free</h4>
+          <p data-cms="value3-desc">No animal products, ever. Our candles are 100% plant-based and kind.</p>
         </div>
         <div class="value-card">
           <div class="value-icon">🫧</div>
-          <h4>Clean Burning</h4>
-          <p>Pure soy wax with cotton wicks for a clean, toxin-free burn every time.</p>
+          <h4 data-cms="value4-title">Clean Burning</h4>
+          <p data-cms="value4-desc">Pure soy wax with cotton wicks for a clean, toxin-free burn every time.</p>
         </div>
         <div class="value-card">
           <div class="value-icon">📦</div>
-          <h4>Sustainable Packaging</h4>
-          <p>Recyclable and minimal packaging, because luxury shouldn't cost the earth.</p>
+          <h4 data-cms="value5-title">Sustainable Packaging</h4>
+          <p data-cms="value5-desc">Recyclable and minimal packaging, because luxury shouldn't cost the earth.</p>
         </div>
       </div>
     </div>
@@ -219,43 +220,43 @@
   <section class="testimonials section-padding">
     <div class="container">
       <div class="section-header fade-up">
-        <p class="subtitle">What Our Community Says</p>
-        <h2>Stories from Our Customers</h2>
+        <p class="subtitle" data-cms="testimonials-subtitle">What Our Community Says</p>
+        <h2 data-cms="testimonials-title">Stories from Our Customers</h2>
       </div>
 
       <div class="testimonials-grid stagger-children">
         <div class="testimonial-card">
           <div class="testimonial-stars">★ ★ ★ ★ ★</div>
-          <p>"The Golden Hour candle has become my evening ritual. The scent fills the room with the most beautiful warmth — it truly feels like a hug."</p>
+          <p data-cms="review1-text">"The Golden Hour candle has become my evening ritual. The scent fills the room with the most beautiful warmth — it truly feels like a hug."</p>
           <div class="testimonial-author">
             <div class="testimonial-avatar">S</div>
             <div class="testimonial-author-info">
-              <div class="name">Sarah M.</div>
-              <div class="location">Los Angeles, CA</div>
+              <div class="name" data-cms="review1-name">Sarah M.</div>
+              <div class="location" data-cms="review1-location">Los Angeles, CA</div>
             </div>
           </div>
         </div>
 
         <div class="testimonial-card">
           <div class="testimonial-stars">★ ★ ★ ★ ★</div>
-          <p>"Beautifully packaged, incredible scent throw, and knowing it's handmade and eco-friendly makes it even more special. I'm a customer for life."</p>
+          <p data-cms="review2-text">"Beautifully packaged, incredible scent throw, and knowing it's handmade and eco-friendly makes it even more special. I'm a customer for life."</p>
           <div class="testimonial-author">
             <div class="testimonial-avatar">E</div>
             <div class="testimonial-author-info">
-              <div class="name">Emma L.</div>
-              <div class="location">London, UK</div>
+              <div class="name" data-cms="review2-name">Emma L.</div>
+              <div class="location" data-cms="review2-location">London, UK</div>
             </div>
           </div>
         </div>
 
         <div class="testimonial-card">
           <div class="testimonial-stars">★ ★ ★ ★ ★</div>
-          <p>"I bought Quiet Night as a gift for my mom and she loved it so much I had to order two more for myself. The lavender is absolutely heavenly."</p>
+          <p data-cms="review3-text">"I bought Quiet Night as a gift for my mom and she loved it so much I had to order two more for myself. The lavender is absolutely heavenly."</p>
           <div class="testimonial-author">
             <div class="testimonial-avatar">J</div>
             <div class="testimonial-author-info">
-              <div class="name">James T.</div>
-              <div class="location">Toronto, CA</div>
+              <div class="name" data-cms="review3-name">James T.</div>
+              <div class="location" data-cms="review3-location">Toronto, CA</div>
             </div>
           </div>
         </div>
@@ -267,9 +268,9 @@
   <section class="cta-section section-padding">
     <div class="container">
       <div class="fade-up">
-        <h2>Ready to Transform<br>Your Space?</h2>
-        <p>Discover the scent that speaks to your soul. Hand-poured, eco-friendly, and made with intention.</p>
-        <a href="shop.html" class="btn btn-accent">Explore the Collection</a>
+        <h2 data-cms="cta-title">Ready to Transform<br>Your Space?</h2>
+        <p data-cms="cta-desc">Discover the scent that speaks to your soul. Hand-poured, eco-friendly, and made with intention.</p>
+        <a href="shop.html" class="btn btn-accent" data-cms="cta-btn">Explore the Collection</a>
       </div>
     </div>
   </section>
@@ -278,9 +279,9 @@
   <section class="newsletter section-padding">
     <div class="container">
       <div class="section-header fade-up">
-        <p class="subtitle">Stay Connected</p>
-        <h2>Join the Diianova Community</h2>
-        <p>Be the first to know about new scents, exclusive collections, and the stories behind our candles.</p>
+        <p class="subtitle" data-cms="newsletter-subtitle">Stay Connected</p>
+        <h2 data-cms="newsletter-title">Join the Diianova Community</h2>
+        <p data-cms="newsletter-desc">Be the first to know about new scents, exclusive collections, and the stories behind our candles.</p>
       </div>
       <form class="newsletter-form fade-up">
         <input type="email" placeholder="Enter your email address" required>
@@ -295,7 +296,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a href="index.html" class="nav-logo">Diian<span>o</span>va</a>
-          <p>Hand-poured soy candles crafted with love, intention, and the finest natural ingredients. Lighting spaces with meaning since 2022.</p>
+          <p data-cms="footer-desc">Hand-poured soy candles crafted with love, intention, and the finest natural ingredients. Lighting spaces with meaning since 2022.</p>
           <div class="footer-social">
             <a href="#" aria-label="Instagram">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
@@ -343,7 +344,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2024 Diianova. All rights reserved. Hand-poured with ♡</p>
+        <p data-cms="footer-copyright">&copy; 2024 Diianova. All rights reserved. Hand-poured with ♡</p>
         <div class="footer-payments">
           <span>Visa</span>
           <span>Mastercard</span>
@@ -354,6 +355,7 @@
     </div>
   </footer>
 
+  <script src="js/cms.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
