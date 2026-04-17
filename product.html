@@ -11,7 +11,7 @@
 <body>
 
   <!-- Announcement Bar -->
-  <div class="announcement-bar">
+  <div class="announcement-bar" data-cms="announcement">
     Free shipping on orders over $75 &nbsp;·&nbsp; Hand-poured with love in small batches
   </div>
 
@@ -59,7 +59,7 @@
         <!-- Gallery -->
         <div class="product-gallery fade-up">
           <div class="product-main-image">
-            <img src="images/0AB4E7F1-6479-4BFF-9764-D073AFA1709F.PNG" alt="Golden Hour candle" style="width:100%;height:100%;object-fit:cover;">
+            <img src="images/0AB4E7F1-6479-4BFF-9764-D073AFA1709F.PNG" alt="Golden Hour candle" data-cms-img="product-main-image" style="width:100%;height:100%;object-fit:cover;">
           </div>
           <div class="product-thumbnails">
             <div class="thumb active"><img src="images/0AB4E7F1-6479-4BFF-9764-D073AFA1709F.PNG" alt="View 1" style="width:100%;height:100%;object-fit:cover;"></div>
@@ -75,11 +75,11 @@
             <a href="index.html">Home</a> <span>/</span> <a href="shop.html">Shop</a> <span>/</span> Golden Hour
           </div>
 
-          <h1>Golden Hour</h1>
-          <p class="product-tagline">"The warmth of a sunset, captured in wax."</p>
-          <p class="product-price">$42.00</p>
+          <h1 data-cms="product-name">Golden Hour</h1>
+          <p class="product-tagline" data-cms="product-tagline">"The warmth of a sunset, captured in wax."</p>
+          <p class="product-price" data-cms="product-price">$42.00</p>
 
-          <p class="product-description">
+          <p class="product-description" data-cms="product-desc">
             Inspired by that magical moment when daylight turns golden, this candle wraps your space in a warm,
             enveloping embrace. Notes of rich amber and creamy vanilla rest on a foundation of grounding sandalwood,
             creating an atmosphere of complete serenity.
@@ -87,19 +87,19 @@
 
           <!-- Scent Profile -->
           <div class="scent-profile">
-            <h3>Scent Profile</h3>
+            <h3 data-cms="product-scent-title">Scent Profile</h3>
             <div class="scent-notes">
               <div class="scent-note">
-                <p class="label">Top Note</p>
-                <p class="note">Bergamot</p>
+                <p class="label" data-cms="product-top-label">Top Note</p>
+                <p class="note" data-cms="product-top-note">Bergamot</p>
               </div>
               <div class="scent-note">
-                <p class="label">Middle Note</p>
-                <p class="note">Amber & Vanilla</p>
+                <p class="label" data-cms="product-mid-label">Middle Note</p>
+                <p class="note" data-cms="product-mid-note">Amber & Vanilla</p>
               </div>
               <div class="scent-note">
-                <p class="label">Base Note</p>
-                <p class="note">Sandalwood & Musk</p>
+                <p class="label" data-cms="product-base-label">Base Note</p>
+                <p class="note" data-cms="product-base-note">Sandalwood & Musk</p>
               </div>
             </div>
           </div>
@@ -109,29 +109,29 @@
             <div class="spec-item">
               <div class="spec-icon">⏱</div>
               <div>
-                <strong>Burn Time</strong><br>
-                45-50 hours
+                <strong data-cms="spec1-title">Burn Time</strong><br>
+                <span data-cms="spec1-value">45-50 hours</span>
               </div>
             </div>
             <div class="spec-item">
               <div class="spec-icon">⚖️</div>
               <div>
-                <strong>Weight</strong><br>
-                8 oz (227g)
+                <strong data-cms="spec2-title">Weight</strong><br>
+                <span data-cms="spec2-value">8 oz (227g)</span>
               </div>
             </div>
             <div class="spec-item">
               <div class="spec-icon">🫧</div>
               <div>
-                <strong>Wax</strong><br>
-                100% Natural Soy
+                <strong data-cms="spec3-title">Wax</strong><br>
+                <span data-cms="spec3-value">100% Natural Soy</span>
               </div>
             </div>
             <div class="spec-item">
               <div class="spec-icon">🌿</div>
               <div>
-                <strong>Wick</strong><br>
-                Cotton & Wood Blend
+                <strong data-cms="spec4-title">Wick</strong><br>
+                <span data-cms="spec4-value">Cotton & Wood Blend</span>
               </div>
             </div>
           </div>
@@ -139,7 +139,7 @@
           <!-- Handpoured Badge -->
           <div class="handpoured-badge">
             <div class="badge-dot"></div>
-            Hand-poured in small batches — Each candle is unique, just like the moment it's made for.
+            <span data-cms="product-handpoured">Hand-poured in small batches — Each candle is unique, just like the moment it's made for.</span>
           </div>
 
           <!-- Quantity & Add to Cart -->
@@ -149,13 +149,13 @@
             <button class="qty-plus">+</button>
           </div>
 
-          <button class="add-to-cart-btn">Add to Cart</button>
+          <button class="add-to-cart-btn" data-cms="product-cart-btn">Add to Cart</button>
 
           <!-- Trust badges below cart -->
           <div style="display:flex;justify-content:center;gap:24px;margin-top:16px;font-size:0.78rem;color:var(--color-text-light);">
-            <span>🌿 Eco-Friendly</span>
-            <span>🐰 Vegan</span>
-            <span>🚚 Free Shipping 75+</span>
+            <span data-cms="trust1">🌿 Eco-Friendly</span>
+            <span data-cms="trust2">🐰 Vegan</span>
+            <span data-cms="trust3">🚚 Free Shipping 75+</span>
           </div>
         </div>
       </div>
@@ -166,8 +166,8 @@
   <section class="featured-products section-padding" style="background:var(--color-cream);">
     <div class="container">
       <div class="section-header fade-up">
-        <p class="subtitle">You May Also Love</p>
-        <h2>Complete the Experience</h2>
+        <p class="subtitle" data-cms="related-subtitle">You May Also Love</p>
+        <h2 data-cms="related-title">Complete the Experience</h2>
       </div>
       <div class="products-grid stagger-children" style="grid-template-columns: repeat(3, 1fr);">
         <a href="product.html" class="product-card">
